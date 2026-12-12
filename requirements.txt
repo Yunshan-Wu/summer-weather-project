@@ -1,0 +1,8 @@
+requests>=2.32,<3
+numpy>=1.26,<3
+pandas>=2.2,<3
+dash>=3,<5
+plotly>=6,<7
+jupyter>=1,<2
+tzdata>=2024.1
+
